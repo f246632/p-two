@@ -1,0 +1,100 @@
+{
+  "menu_categories": [
+    {
+      "category": "Signature Cocktails",
+      "items": [
+        {
+          "name": "Mojito",
+          "description": "Fresh mint, lime, rum, soda water",
+          "price": "€4.50"
+        },
+        {
+          "name": "Swimmingpool",
+          "description": "Vodka, blue curaçao, pineapple juice, coconut cream",
+          "price": "€5.00"
+        },
+        {
+          "name": "Classic Caipirinha",
+          "description": "Cachaça, lime, brown sugar",
+          "price": "€4.50"
+        },
+        {
+          "name": "Berlin Mule",
+          "description": "Vodka, ginger beer, lime, fresh mint",
+          "price": "€5.50"
+        }
+      ]
+    },
+    {
+      "category": "Classic Cocktails",
+      "items": [
+        {
+          "name": "Cosmopolitan",
+          "description": "Vodka, triple sec, cranberry juice, lime",
+          "price": "€5.00"
+        },
+        {
+          "name": "Margarita",
+          "description": "Tequila, triple sec, lime juice",
+          "price": "€4.50"
+        },
+        {
+          "name": "Piña Colada",
+          "description": "Rum, coconut cream, pineapple juice",
+          "price": "€5.50"
+        },
+        {
+          "name": "Long Island Iced Tea",
+          "description": "Five spirits, cola, lemon",
+          "price": "€6.00"
+        }
+      ]
+    },
+    {
+      "category": "Beer & Wine",
+      "items": [
+        {
+          "name": "Draft Beer",
+          "description": "Local and imported varieties",
+          "price": "€3.50"
+        },
+        {
+          "name": "Bottled Beer",
+          "description": "Wide selection of craft and premium beers",
+          "price": "€4.00"
+        },
+        {
+          "name": "House Wine (Glass)",
+          "description": "Red, white, or rosé",
+          "price": "€4.50"
+        }
+      ]
+    },
+    {
+      "category": "Non-Alcoholic",
+      "items": [
+        {
+          "name": "Virgin Mojito",
+          "description": "Fresh mint, lime, soda water",
+          "price": "€3.50"
+        },
+        {
+          "name": "Fresh Juices",
+          "description": "Orange, apple, cranberry",
+          "price": "€3.00"
+        },
+        {
+          "name": "Soft Drinks",
+          "description": "Cola, Sprite, Fanta",
+          "price": "€2.50"
+        }
+      ]
+    }
+  ],
+  "special_offers": [
+    "Happy Hour: Monday-Friday 17:00-19:00 - All cocktails €4",
+    "Weekend Special: Saturday cocktail of the day €5"
+  ],
+  "price_range": "€1-10 per person",
+  "payment_methods": ["Cash", "EC Card", "Credit Card"]
+}

@@ -1,0 +1,49 @@
+{
+  "google_rating": "4.4/5",
+  "total_reviews": "511",
+  "platform_reviews": {
+    "google": {
+      "rating": 4.4,
+      "count": 511
+    },
+    "tripadvisor": {
+      "reviews": "Available",
+      "photos": 76
+    },
+    "facebook": {
+      "likes": 419,
+      "checkins": 1489
+    }
+  },
+  "reviews": [
+    {
+      "author": "Anonymous Customer",
+      "rating": 5,
+      "text": "Sehr gute Bar und voll zu empfehlen auch wenn es ab gelegen ist dort lernt man coole Leute kennen von jung bis alt es macht immer wieder spaß mit fast allen verschiedenen Gesellschaften komplett entspannt.",
+      "date": "2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Regular Patron",
+      "rating": 4,
+      "text": "Cool service. The staff is friendly. Tasty and affordable cocktails - starting at €4. Great atmosphere where everyone feels welcome.",
+      "date": "2024",
+      "platform": "Restaurant Guru"
+    },
+    {
+      "author": "Cocktail Enthusiast",
+      "rating": 5,
+      "text": "Best place for cocktails in Hellersdorf! The Mojito and Swimmingpool are highly recommended. Outdoor seating when the weather is nice. Price per person: €1-10.",
+      "date": "2024",
+      "platform": "Google"
+    }
+  ],
+  "highlights": [
+    "Affordable cocktails starting at €4",
+    "Friendly and welcoming atmosphere",
+    "Great place to meet people from all walks of life",
+    "Outdoor seating available",
+    "Popular drinks: Mojito, Swimmingpool",
+    "Price range: €1-10 per person"
+  ]
+}
